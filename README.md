@@ -154,155 +154,6 @@ No framework or build system is required.
 
 ---
 
-# 🎨 Design System
-
-### Background
-
-```css
---bg: #0a0912;
---bg-2: #120f1e;
-```
-
-### Text
-
-```css
---ink: #f1edff;
---muted: #8d86ad;
-```
-
-### Accent
-
-```css
---accent: #9b8cff;
---accent-deep: #5b4fe0;
---accent-glow: #d7cfff;
-```
-
-The color palette creates a dark environment with purple/lavender neon highlights.
-
----
-
-# ♾️ Infinity Animation
-
-The infinity symbol is created entirely with SVG.
-
-The main animation path uses:
-
-```html
-<path id="flowPath" ... />
-```
-
-A gradient is applied to the path:
-
-```html
-<linearGradient id="tubeGrad">
-```
-
-and a traveling particle follows the path using:
-
-```html
-<animateMotion>
-```
-
-JavaScript dynamically calculates the SVG path length:
-
-```javascript
-const len = flowPath.getTotalLength();
-```
-
-and continuously updates the stroke offset using:
-
-```javascript
-requestAnimationFrame(animateFlow);
-```
-
-This creates the continuous plasma-flow effect.
-
----
-
-# 🖥️ Running Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/aaryan2203/your-portfolio-repository.git
-```
-
-Enter the project:
-
-```bash
-cd your-portfolio-repository
-```
-
-Then open:
-
-```text
-index.html
-```
-
-in your browser.
-
-### Recommended
-
-Use **VS Code + Live Server**.
-
-1. Open the project in VS Code.
-2. Install the **Live Server** extension.
-3. Right-click `index.html`.
-4. Select **Open with Live Server**.
-
----
-
-# 🚀 Deployment
-
-Because this is a static website, it can be deployed using:
-
-* GitHub Pages
-* Vercel
-* Netlify
-* Cloudflare Pages
-
-### GitHub Pages
-
-Push the project to GitHub and enable:
-
-```text
-Repository
-→ Settings
-→ Pages
-→ Deploy from branch
-→ main
-→ /root
-```
-
-Your portfolio will then be available through your GitHub Pages domain.
-
----
-
-# 📸 Preview
-
-Add your portfolio screenshot here:
-
-```markdown
-![Portfolio Preview](assets/preview.png)
-```
-
-Recommended screenshot:
-
-```text
-┌──────────────────────────────────────┐
-│              ARGON                   │
-│                                      │
-│          ♾️ Animated Infinity        │
-│                                      │
-│        Developer Portfolio           │
-│                                      │
-│ Web Development • Cybersecurity      │
-│          • AI / ML                   │
-└──────────────────────────────────────┘
-```
-
----
 
 # 🔐 Security & Privacy
 
@@ -330,44 +181,6 @@ You can customize the portfolio by editing `index.html`.
 <h1>ARGON</h1>
 ```
 
-### Change Tagline
-
-```html
-<p class="tagline">
-Your new introduction here...
-</p>
-```
-
-### Change Social Links
-
-Update the corresponding URLs:
-
-```html
-<a href="https://github.com/USERNAME">
-```
-
-```html
-<a href="https://linkedin.com/in/USERNAME">
-```
-
-```html
-<a href="https://instagram.com/USERNAME">
-```
-
-### Change Colors
-
-Modify the CSS variables:
-
-```css
-:root {
-    --bg: #0a0912;
-    --bg-2: #120f1e;
-    --accent: #9b8cff;
-    --accent-deep: #5b4fe0;
-}
-```
-
----
 
 # 📈 Future Improvements
 
@@ -414,7 +227,7 @@ https://linkedin.com/in/aaryan2203
 
 **Instagram**
 
-https://instagram.com/_aaryan2203
+https://www.instagram.com/argonnnnnnnnnnnnn/
 
 </div>
 
